@@ -15,21 +15,21 @@ import couple10 from "@/assets/WhatsApp Image 2026-12-30 at 11.26.11 PM (4).jpeg
 import couple11 from "@/assets/WhatsApp Image 2026-12-30 at 11.26.11 PM (5).jpeg";
 import couple12 from "@/assets/WhatsApp Image 2026-12-30 at 11.26.11 PM (6).jpeg";
 import couple13 from "@/assets/WhatsApp Image 2026-12-30 at 11.26.11 PM (7).jpeg";
-import us1 from "@/assets/us-1.jpg.asset.json";
-import us2 from "@/assets/us-2.jpg.asset.json";
-import us3 from "@/assets/us-3.jpg.asset.json";
-import us4 from "@/assets/us-4.jpg.asset.json";
-import us5 from "@/assets/us-5.jpg.asset.json";
-import us6 from "@/assets/us-6.jpg.asset.json";
-import heartPhoto from "@/assets/heart-photo.jpg.asset.json";
+import us1 from "@/assets/us1.jpeg";
+import us2 from "@/assets/us2.jpeg";
+import us3 from "@/assets/us3.jpeg";
+import us4 from "@/assets/us4.jpeg";
+import us5 from "@/assets/us5.jpeg";
+import us6 from "@/assets/us6.jpeg";
+import heartPhoto from "@/assets/heart-photo.jpeg";
 import music from "@/assets/romantic-instrumental.mp3.asset.json";
 
 export const PHOTOS = {
   // Page 1: three Polaroids above the title and three below.
-  welcomeTop: [us1.url, us2.url, us3.url],
-  welcomeBottom: [us4.url, us5.url, us6.url],
+  welcomeTop: [us1, us2, us3],
+  welcomeBottom: [us4, us5, us6],
   // Page 3: the photo inside the heart frame.
-  passcodeHeart: heartPhoto.url,
+  passcodeHeart: heartPhoto,
   finalPolaroid: couple4,
     memories: [
     couple1,
