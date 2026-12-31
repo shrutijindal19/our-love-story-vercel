@@ -37,7 +37,7 @@ export const MEMORY_CAPTIONS = [
   "",
   ""
   "",
-  ""
+  "",
 ];
 
 // Page 6: her resolutions, kept exactly as written.
